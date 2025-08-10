@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Mood Tracker</title>
+    <link rel="stylesheet" href="Mood.css">
+</head>
+<body>
+    <div class="mood-form">
+        <label for="date">Date:</label>
+        <input type="date" id="date">
+        
+        <label for="mood">Mood:</label>
+        <select id="mood">
+            <option value="Happy">Happy</option>
+            <option value="Sad">Sad</option>
+            <option value="Excited">Excited</option>
+            <option value="Tired">Tired</option>
+            <option value="Angry">Angry</option>
+        </select>
+        
+        <label for="notes">Notes:</label>
+        <textarea id="notes" placeholder="Write Something..."></textarea>
+
+        <button id="saveMood">Save Mood</button>
+    </div>
+
+    <div class="mood-list">
+        <h2>Saved Moods</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Mood</th>
+                    <th>Notes</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="moodTableBody"></tbody>
+        </table>
+    </div>
+
+    <div class="mood-status">
+        <h2>Mood Summary</h2>
+        <canvas id="moodChart"></canvas>
+    </div>
+
+    <script src="Mood.js"></script>
+</body>
+</html>

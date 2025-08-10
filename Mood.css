@@ -1,0 +1,49 @@
+body{
+    font-family:Arial,sans-serif;
+    background: #f4f6f8;
+    color: #333;
+    padding: 20px;
+}
+h1,h2{
+    text-align:center
+}
+.mood-form, .mood-list{
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1)
+}
+label{
+    display:block;
+    margin-top: 10px;
+}
+input,select,textarea,button{
+    width:100%;
+    margin-top: 5px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+button{
+    background: #4cafef;
+    color:2white;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:10px;
+}
+th,td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align: left;
+}
+tr:nth-child(even){
+    background: #f9f9f9;
+}
+/*Mood Colors*/
+.mood-happy{background-color: #fff9c4; }
+.mood-sad{background-color: #bbdefb; }
+.mood-excited{background-color: #c8e6c9; }
+.mood-tired{background-color: #ffe0b2; }
+.mood-angry{background-color: #ffcdd2; }
